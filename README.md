@@ -1,4 +1,4 @@
-# cjk-typesetting
+# 中文文案排版（cjk-typesetting）
 
 An agent skill that checks and fixes the typography of Chinese and mixed Chinese-English text: spacing between Chinese and Latin letters or numbers, full-width versus half-width punctuation and digits, stacked punctuation, and proper-noun capitalization.
 
@@ -57,7 +57,7 @@ The skill picks one of four modes from the request:
 | "fix", "排版", or you paste text | Full pass: applies every rule, returns corrected text and a summary |
 | "check", "有没有问题", "review" | Report only: lists each issue with line and rule, edits nothing |
 | "is this right?", one line | Point answer in one or two sentences |
-| Text with no Chinese | Says the rules don't apply and stops |
+| Text with no Chinese | Typesets it as ordinary English text, without applying these rules |
 
 ## Use the check script directly
 

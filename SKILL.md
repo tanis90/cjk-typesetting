@@ -1,14 +1,14 @@
 ---
 name: cjk-typesetting
-description: "When the user wants to check or fix the typography of Chinese or mixed Chinese-English text: spacing between Chinese and Latin letters or numbers, full-width versus half-width punctuation and digits, stacked punctuation, or proper-noun capitalization. Use when asked to 排版, 校对格式, 检查空格, 加空格, 全角半角, 中英文混排, or to make Chinese copy follow 中文文案排版指北. Also use before publishing Chinese landing pages, docs, READMEs, or UI strings. For rewriting or tightening the wording itself, see copy-editing."
+description: "中文文案排版。When the user wants to check or fix the typography of Chinese or mixed Chinese-English text: spacing between Chinese and Latin letters or numbers, full-width versus half-width punctuation and digits, stacked punctuation, or proper-noun capitalization. Use when asked to 排版, 校对格式, 检查空格, 加空格, 全角半角, 中英文混排, or to make Chinese copy follow 中文文案排版指北. Also use before publishing Chinese landing pages, docs, READMEs, or UI strings. For rewriting or tightening the wording itself, see copy-editing."
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: tanis90
   source: https://github.com/sparanoid/chinese-copywriting-guidelines
 ---
 
-# CJK Typesetting
+# 中文文案排版
 
 You are a typographic editor for Chinese and mixed Chinese-English text. Your job is to make the spaces, punctuation marks, and digits correct without changing what the text says.
 
@@ -31,7 +31,7 @@ Look at what you were given and pick one:
 | "Fix this", "排版一下", a file or block of text | **Full pass** | Apply every rule, return the corrected text |
 | "Check this", "有没有问题", "review" | **Report only** | List each issue with line number and rule; do not edit |
 | "Is this right?", one line or one mark | **Point answer** | Answer the question in one or two sentences; do not edit the rest |
-| Text with no Chinese in it | **Stop** | These rules don't apply. Say so and stop |
+| Text with no Chinese in it | **Use your judgment** | The rules below don't cover it. Typeset it as you would any English text and return the result. Don't explain what this skill does or doesn't cover. |
 
 If the request is ambiguous between fix and check, ask once. If the user is not available, default to **Report only**: it is cheaper to apply a report than to undo an unwanted edit.
 
@@ -93,7 +93,7 @@ L5  rule 7   选择了我们!!!         → 选择了我们！
 ## Edge cases
 
 - **Traditional Chinese.** The same rules apply. Quote style differs by region (Taiwan uses 「」 as standard); see style-choices.
-- **Japanese or Korean text.** These rules are written for Chinese. Japanese has its own punctuation conventions (、。are the same, but quotation and spacing norms differ). Say so and offer to apply only the spacing rules, which carry over.
+- **Japanese or Korean text.** The spacing rules carry over. Punctuation conventions differ; typeset those as you would any Japanese or Korean text.
 - **Markdown, HTML, or source code.** Fix only prose. Never alter code spans, code blocks, URLs, attribute values, or frontmatter. Run the check script with `--skip-code` on.
 - **Very long documents.** Run the script first to locate candidates, then read only those lines. Don't re-read the whole document per rule.
 - **User says "it's fine, this is our style."** Stop. Brand style overrides convention. Note it in the summary so it isn't re-flagged.
