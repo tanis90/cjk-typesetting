@@ -1,9 +1,9 @@
 ---
 name: cjk-typesetting
-description: "中文文案排版。When the user wants to check or fix the typography of Chinese or mixed Chinese-English text: spacing between Chinese and Latin letters or numbers, full-width versus half-width punctuation and digits, stacked punctuation, or proper-noun capitalization. Use when asked to 排版, 校对格式, 检查空格, 加空格, 全角半角, 中英文混排, or to make Chinese copy follow 中文文案排版指北. Also use before publishing Chinese landing pages, docs, READMEs, or UI strings. For rewriting or tightening the wording itself, see copy-editing."
+description: "中文文案排版。When the user wants to check or fix the typography of Chinese or mixed Chinese-English text: spacing between Chinese and Latin letters or numbers, full-width versus half-width punctuation and digits, stacked punctuation, or proper-noun capitalization. Use when asked to 排版, 校对格式, 检查格式, 格式规范, 检查空格, 加空格, 全角半角, 全角, 半角, 标点, 标点符号, 中英文混排, 中文和英文之间, 数字和单位, 直角引号, 引号, 感叹号, or to make Chinese copy follow 中文文案排版指北. Also use before publishing Chinese landing pages, docs, 文档, READMEs, UI strings, 公众号, or 推文. For rewriting or tightening the wording itself, see copy-editing."
 license: MIT
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   author: tanis90
   source: https://github.com/sparanoid/chinese-copywriting-guidelines
 ---
@@ -40,7 +40,7 @@ If the request is ambiguous between fix and check, ask once. If the user is not 
 A document can hold Chinese sentences, English sentences, and mixed sentences. Rules apply per sentence, not per document:
 
 - **Chinese sentence** (contains Han characters): spacing and full-width rules apply.
-- **English sentence** (no Han characters): leave it alone. No added spaces, no full-width marks.
+- **English sentence** (no Han characters): the Chinese rules don't apply to it. Don't add full-width marks or spaces between scripts. Typeset it as you would any English text.
 - **Embedded English** inside a Chinese sentence (a product name, a quote, a code span): the English words keep their own spelling and internal punctuation. The punctuation that belongs to the *sentence* is full-width.
 
 When unsure which sentence a mark belongs to, read outward from the mark to the nearest sentence boundary.

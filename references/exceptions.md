@@ -94,4 +94,4 @@ No space inside the number expression. Spaces only where it meets Chinese.
 
 The rules in this skill are written for Simplified Chinese. They carry over to Traditional Chinese with one difference: quote style. Taiwan and Hong Kong published usage treats 「」 as standard, not a project choice. See [style-choices.md](style-choices.md).
 
-Japanese and Korean have their own conventions. Spacing between CJK and Latin carries over; punctuation rules do not. Say so and apply spacing only.
+Japanese and Korean have their own conventions. Spacing between CJK and Latin carries over; punctuation rules do not. Typeset the punctuation as you would any Japanese or Korean text.
